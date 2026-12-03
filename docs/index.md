@@ -4,6 +4,18 @@ Welcome to the **community knowledge base for PezkuwiChain** — a sovereign
 blockchain ecosystem built for the Kurdish nation and the cultural nations of
 the world.
 
+!!! warning "Status: mainnet has not launched yet"
+    PezkuwiChain's mainnet has **no genesis yet**. The public testnet is **Zagros**
+    (`wss://zagros-rpc.pezkuwichain.io`). The network at `rpc.pezkuwichain.io` is a
+    closed tester network that is shut down on the day mainnet reaches genesis.
+    Token figures in this wiki are the genesis design, not a circulating supply.
+
+PezkuwiChain is a public infrastructure project of the **Dijital Kurdistan Tech
+Institute**. Its software is developed by **PEZ KIWI Company** (KRG Reg. 40633) in
+cooperation with developers. To contribute paid development work, contact PEZ KIWI
+Company; to contribute to a nation's open-source code for free, contribute directly
+on [GitHub](https://github.com/pezkuwichain).
+
 This wiki explains, in plain language, how the network is put together, what its
 tokens are, and how to use the apps around it. If you are a developer looking for
 the SDK and runtime reference, see the **[SDK documentation](https://docs.pezkuwichain.io/)**.

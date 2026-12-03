@@ -6,8 +6,8 @@ You can take part in three ways: **nominate** (easiest), **validate**, or run a
 
 !!! important "Staking lives on Asset Hub"
     Nominate, check `staking.counterForNominators`, and read staking figures **on
-    Asset Hub** (`wss://asset-hub-rpc.pezkuwichain.io`), not the relay chain. It has
-    been there since genesis — this network has no migration to perform, and
+    Asset Hub** (testnet: `wss://zagros-asset-hub-rpc.pezkuwichain.io`), not the relay chain. It is
+    there from genesis — this network has no migration to perform, and
     upstream text about an "Asset Hub Migration" does not describe it.
 
 ## Nominating (recommended for most users)

@@ -35,9 +35,9 @@ then connect to apps like the [governance app](https://app.pezkuwichain.io/) or
 | Resource | Purpose | Link |
 |----------|---------|------|
 | **SDK documentation** | Runtime, pallets, and `@pezkuwi/*` API reference | [docs.pezkuwichain.io](https://docs.pezkuwichain.io/) |
-| **Relay RPC** | Connect to the relay chain | `wss://rpc.pezkuwichain.io` |
-| **Asset Hub RPC** | Connect to Asset Hub | `wss://asset-hub-rpc.pezkuwichain.io` |
-| **People Chain RPC** | Connect to the People Chain | `wss://people-rpc.pezkuwichain.io` |
+| **Relay RPC (Zagros testnet)** | Connect to the testnet relay chain | `wss://zagros-rpc.pezkuwichain.io` |
+| **Asset Hub RPC (Zagros testnet)** | Connect to the testnet Asset Hub | `wss://zagros-asset-hub-rpc.pezkuwichain.io` |
+| **People Chain RPC (Zagros testnet)** | Connect to the testnet People Chain | `wss://zagros-people-rpc.pezkuwichain.io` |
 | **GitHub** | Source code & SDK | [github.com/pezkuwichain](https://github.com/pezkuwichain) |
 
 ## How the pieces fit together

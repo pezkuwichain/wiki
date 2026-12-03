@@ -33,7 +33,7 @@ test transfer first for large amounts.
 
 ### Where do I stake / nominate?
 
-On **Asset Hub** (`wss://asset-hub-rpc.pezkuwichain.io`) — where it has been since
+On **Asset Hub** (testnet: `wss://zagros-asset-hub-rpc.pezkuwichain.io`) — where it is from
 genesis, not after a migration. See [Staking](staking.md).
 
 ### How do I vote on proposals?
