@@ -44,13 +44,18 @@ for you.
 
 ## 4. Connect to the network (developers)
 
-Public RPC endpoints:
+Mainnet has not reached genesis yet. Build and test against the public testnet,
+**Zagros**:
 
-| Chain | Endpoint |
+| Chain | Zagros testnet endpoint |
 |-------|----------|
-| Relay chain | `wss://rpc.pezkuwichain.io` |
-| Asset Hub | `wss://asset-hub-rpc.pezkuwichain.io` |
-| People Chain | `wss://people-rpc.pezkuwichain.io` |
+| Relay chain | `wss://zagros-rpc.pezkuwichain.io` |
+| Asset Hub | `wss://zagros-asset-hub-rpc.pezkuwichain.io` |
+| People Chain | `wss://zagros-people-rpc.pezkuwichain.io` |
+
+The endpoints at `rpc.pezkuwichain.io`, `asset-hub-rpc.pezkuwichain.io` and
+`people-rpc.pezkuwichain.io` belong to a closed tester network that is shut down on
+the day mainnet reaches genesis; do not build on them.
 
 Build with the `@pezkuwi/*` libraries (the sovereign equivalent of `@polkadot/*`).
 See the **[SDK documentation](https://docs.pezkuwichain.io/)** for the API

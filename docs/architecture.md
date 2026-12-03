@@ -8,7 +8,7 @@ a scaling decision. It is a **separation-of-powers decision expressed as topolog
 the chain that holds the register is not the chain that holds the money, and neither
 is the chain that produces blocks.
 
-**Five chains are specified; two run from the first block.** The relay schedules
+**Five chains are specified; three run from the first block — the relay and two teyrchains.** The relay schedules
 exactly two cores at genesis — Asset Hub and People, the two a state cannot run
 without. Bridge Hub and Coretime are written and will be seated when there is
 traffic for them to carry.
@@ -42,7 +42,7 @@ does: the citizen roll and the `welati` pezpallet are on the People chain, and H
 conviction voting is on the Asset Hub and the relay. A diagram showing a fourth
 "Governance" box described a plan that was never built.
 
-### Relay Chain (PezkuwiChain Mainnet)
+### Relay Chain
 
 The backbone. It runs the **validator set** that secures the whole network using
 **TNPoS** (Trust-enhanced Nominated Proof-of-Stake), in which a score decides
@@ -51,7 +51,8 @@ The backbone. It runs the **validator set** that secures the whole network using
 Block time is roughly **6 seconds**. The relay has **no `root` governance track of
 its own**: root arrives from the People chain and nowhere else.
 
-- Public RPC: `wss://rpc.pezkuwichain.io`
+- Mainnet: not yet launched (no genesis yet)
+- Public testnet (Zagros) RPC: `wss://zagros-rpc.pezkuwichain.io`
 
 ### Asset Hub
 
@@ -60,12 +61,12 @@ NFTs (**PEZ-721**) live here, managed by the `pallet-assets` and `pallet-nfts`
 runtime modules. Asset Hub is run by **collators** (block producers for the
 teyrchain).
 
-**Staking runs on Asset Hub** (via the async staking pallet), and has since genesis
+**Staking runs on Asset Hub** (via the async staking pallet), from genesis
 — this network has no migration to perform. If you are nominating or checking
 staking figures, Asset Hub is the source of truth. It also holds **every fund**,
 including the treasury the five spender tracks pay from.
 
-- Public RPC: `wss://asset-hub-rpc.pezkuwichain.io`
+- Public testnet (Zagros) RPC: `wss://zagros-asset-hub-rpc.pezkuwichain.io`
 
 ### People Chain
 
@@ -73,7 +74,7 @@ Handles **identity and citizenship** — on-chain identities and privacy-preserv
 KYC. It is also run by collators. The People Chain keeps identity workloads off
 the relay chain so they stay cheap and fast.
 
-- Public RPC: `wss://people-rpc.pezkuwichain.io`
+- Public testnet (Zagros) RPC: `wss://zagros-people-rpc.pezkuwichain.io`
 
 ### Bridge Hub and Coretime
 

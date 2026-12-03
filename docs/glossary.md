@@ -3,7 +3,7 @@
 **Asset Hub**
 : The teyrchain (1000) that holds **every fund** and manages assets — all **PEZ-20**
   tokens and **PEZ-721** NFTs — and runs staking and the validator election. Run by
-  collators. Staking has been here since genesis: this network has never had a
+  collators. Staking is here from genesis: this network has no
   migration to perform, so text describing an "Asset Hub Migration" is describing
   upstream's history rather than this chain's.
 
